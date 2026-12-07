@@ -369,6 +369,29 @@
     "Year 1 PM fee paid back by builder"
    ],
    "proformaFileId": "1HikBIHpTzZiyHy0PwLAArQ31fZI-XpWp"
+  },
+  {
+   "slug": "elmwood-8plex",
+   "title": "Elmwood 8-Plex",
+   "subtitle": "Elmwood · Edmonton",
+   "placeholder": "Elmwood",
+   "units": 8,
+   "cashFlow": 25282,
+   "completeSort": 2027.2,
+   "dscr": "1.24",
+   "completion": "Spring 2027",
+   "image": "images/inv/elmwood-8plex.webp",
+   "driveImageId": "1PqzYbgsZIBeeM7nyFVxtQdkNDFN4z9FM",
+   "packageFolder": "1SgK2bbJECPb7zuvw-hb724nc8qLXs-Bg",
+   "price": 2250000,
+   "deposit": 112500,
+   "incentives": [
+    "Appliances included",
+    "Blinds included",
+    "Landscaping included",
+    "Year 1 PM fee paid back by builder"
+   ],
+   "proformaFileId": "1JJWkInjiJS276K6V20cP1MhEgh3eogQF"
   }
  ]
 }
